@@ -2,8 +2,6 @@
 
 Choose a font for your notes and interface, then pick a palette for daylight and another for after dark. All five fonts and seven palettes work offline with the [skepvox theme](https://github.com/skepvox/obsidian). You can use them without a skepvox account.
 
-The first public release is in preparation.
-
 **Book downloads are limited to the skepvox Owner during testing.** The library shows the available titles. Public downloads and registration are closed.
 
 ![The desktop panel with Google Sans selected, Rosé Pine Dawn for light mode and Dracula for dark mode](./images/desktop-dracula.png)
@@ -47,4 +45,4 @@ For help, [open an issue](https://github.com/skepvox/obsidian-plugin-releases/is
 
 ## License
 
-skepvox is closed source. The [license](./LICENSE) covers the plugin. The theme, books and reader notes have separate terms. Literata, Google Sans and Google Sans Code are distributed under the SIL Open Font License. The stylesheet includes the font files, credits and license notices.
+skepvox is closed source and free for personal use only. The [license](./LICENSE) covers the plugin. The theme, books and reader notes have separate terms. Literata, Google Sans and Google Sans Code are distributed under the SIL Open Font License. The stylesheet includes the font files, credits and license notices.

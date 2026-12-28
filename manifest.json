@@ -1,0 +1,10 @@
+{
+  "id": "skepvox",
+  "name": "skepvox",
+  "version": "0.2.9",
+  "minAppVersion": "1.16.2",
+  "description": "Choose fonts and separate light and dark palettes for the skepvox theme. Book downloads are limited to the skepvox Owner.",
+  "author": "skepvox",
+  "authorUrl": "https://www.skepvox.com",
+  "isDesktopOnly": false
+}
