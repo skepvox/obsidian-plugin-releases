@@ -33,7 +33,7 @@ The skepvox mark in the ribbon opens **Library**. Connecting never downloads a b
   <img src="./images/iphone-library.png" width="310" alt="Library on iPhone with the Owner-only notice, a blank one-time code field and the list of books">
 </p>
 
-A downloaded book opens in Reading view. To annotate it, switch to editing and write below the **Reading Notes** callout. Restoring a passage replaces the text above the notes and saves a backup. Keep the numbered links, divider and notes heading in place. **Remove** sends an unchanged copy to the vault trash and moves an edited copy to the Backups folder inside skepvox. Turning off the plugin leaves the Markdown files in your vault.
+A downloaded book opens in Reading view. To annotate it, switch to editing and write below the **Reading Notes** callout. Restoring a passage replaces the text above the notes and saves a backup. Keep the numbered links, divider and notes heading in place. **Remove** follows your vault’s deletion preference for unchanged books and moves edited books, including your notes, to the Backups folder inside skepvox. Turning off the plugin leaves the Markdown files in your vault.
 
 ## Privacy and support
 
