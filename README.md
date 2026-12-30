@@ -1,6 +1,6 @@
 # skepvox
 
-Choose a font for your notes and interface, then pick a palette for daylight and another for after dark. All five fonts and seven palettes work offline with the [skepvox theme](https://github.com/skepvox/obsidian). You can use them without a skepvox account.
+Choose a font for your notes and interface, then pick a palette for daylight and another for after dark. All five fonts and eight palettes work offline with the [skepvox theme](https://github.com/skepvox/obsidian). You can use them without a skepvox account.
 
 **Book downloads are limited to the skepvox Owner during testing.** The library shows the available titles. Public downloads and registration are closed.
 
@@ -8,9 +8,11 @@ Choose a font for your notes and interface, then pick a palette for daylight and
 
 ## Set up your vault
 
-1. In Obsidian 1.16.2 or later, open **Settings → Appearance → Themes**. Install or update **skepvox** to 1.0.9 or later and select it.
+1. In Obsidian 1.16.2 or later, open **Settings → Appearance → Themes**. Install or update **skepvox** to 1.0.12 or later and select it.
 2. Enable **skepvox** under **Community plugins**. Open **Settings → skepvox** or run **skepvox: Choose fonts and colors** from the command palette.
 3. Select a font and one palette for each mode. A check mark shows each choice. The current mode updates as soon as you make a selection.
+
+For warm coral text on black, choose **skepvox Midnight Reading** under **Dark mode palette**. The colors also apply to Files, buttons, Settings, the Library and Bases. Update the theme along with the plugin for the latest Kanban styling and the fine link underlines shared by every palette.
 
 Keep using **Settings → Appearance** to change the font size or follow your system’s light and dark modes. A font set explicitly in Obsidian takes precedence. If a choice seems to have no effect, check your interface, text and monospace font overrides.
 
