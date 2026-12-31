@@ -1,24 +1,24 @@
 # skepvox
 
-Choose a font for your notes and interface, then pick a palette for daylight and another for after dark. All five fonts and eight palettes work offline with the [skepvox theme](https://github.com/skepvox/obsidian). You can use them without a skepvox account.
+Choose a palette for dark mode, another for light mode and a font for your notes and interface. All five fonts and eight palettes work offline with the [skepvox theme](https://github.com/skepvox/obsidian). You can use them without a skepvox account.
 
 **Book downloads are limited to the skepvox Owner during testing.** The library shows the available titles. Public downloads and registration are closed.
 
-![The desktop panel with Google Sans selected, Rosé Pine Dawn for light mode and Dracula for dark mode](./images/desktop-dracula.png)
+![The desktop panel with Dracula for dark mode, Rosé Pine Dawn for light mode and Google Sans selected](./images/desktop-dracula.png)
 
 ## Set up your vault
 
 1. In Obsidian 1.16.2 or later, open **Settings → Appearance → Themes**. Install or update **skepvox** to 1.0.12 or later and select it.
 2. Enable **skepvox** under **Community plugins**. Open **Settings → skepvox** or run **skepvox: Choose fonts and colors** from the command palette.
-3. Select a font and one palette for each mode. A check mark shows each choice. The current mode updates as soon as you make a selection.
+3. Pick a palette under **Dark mode palette** and **Light mode palette**, then choose a typeface under **Font family**. A check mark shows each selection. The active palette changes immediately. Obsidian uses the other palette when you switch modes.
 
 For warm coral text on black, choose **skepvox Midnight Reading** under **Dark mode palette**. The colors also apply to Files, buttons, Settings, the Library and Bases. Update the theme along with the plugin for the latest Kanban styling and the fine link underlines shared by every palette.
 
-Keep using **Settings → Appearance** to change the font size or follow your system’s light and dark modes. A font set explicitly in Obsidian takes precedence. If a choice seems to have no effect, check your interface, text and monospace font overrides.
+skepvox keeps your existing **Light**, **Dark** or **Adapt to system** setting. Use **Settings → Appearance** to change the base color scheme or font size. A font set explicitly in Obsidian takes precedence. If a choice seems to have no effect, check your interface, text and monospace font overrides.
 
 <p align="center">
-  <img src="./images/iphone-literata.png" width="43%" alt="The iPhone settings panel with Literata and Rosé Pine Dawn selected">
-  <img src="./images/iphone-palettes.png" width="43%" alt="The iPhone settings panel in Dracula with both palettes and the Owner-only notice">
+  <img src="./images/iphone-palettes.png" width="43%" alt="Narrow Settings panel in dark mode with skepvox Midnight Reading and Google Sans">
+  <img src="./images/iphone-literata.png" width="43%" alt="Narrow Settings panel in light mode with Rosé Pine Dawn and Literata">
 </p>
 
 ## Choose a typeface
